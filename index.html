@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reddit Trending - Most Viewed Posts</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">
+                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/reddit.svg" alt="Reddit Logo" class="reddit-logo">
+                    Reddit Trending
+                </h1>
+                <div class="controls">
+                    <div class="search-container">
+                        <input type="text" id="searchInput" class="search-input" placeholder="Search posts...">
+                        <i class="fas fa-search search-icon"></i>
+                    </div>
+                    <select id="subredditSelect" class="subreddit-select">
+                        <option value="all">r/all</option>
+                        <option value="popular">r/popular</option>
+                        
+                        <!-- Main Communities -->
+                        <option value="AskReddit">r/AskReddit</option>
+                        <option value="funny">r/funny</option>
+                        <option value="todayilearned">r/todayilearned</option>
+                        <option value="worldnews">r/worldnews</option>
+                        <option value="news">r/news</option>
+                        <option value="pics">r/pics</option>
+                        <option value="gaming">r/gaming</option>
+                        <option value="aww">r/aww</option>
+                        <option value="mildlyinteresting">r/mildlyinteresting</option>
+                        <option value="interestingasfuck">r/interestingasfuck</option>
+                        
+                        <!-- Technology & Science -->
+                        <option value="technology">r/technology</option>
+                        <option value="science">r/science</option>
+                        <option value="programming">r/programming</option>
+                        <option value="MachineLearning">r/MachineLearning</option>
+                        <option value="artificial">r/artificial</option>
+                        <option value="gadgets">r/gadgets</option>
+                        <option value="futurology">r/futurology</option>
+                        <option value="space">r/space</option>
+                        <option value="dataisbeautiful">r/dataisbeautiful</option>
+                        
+                        <!-- Entertainment -->
+                        <option value="movies">r/movies</option>
+                        <option value="television">r/television</option>
+                        <option value="music">r/music</option>
+                        <option value="netflix">r/netflix</option>
+                        <option value="Marvel">r/Marvel</option>
+                        <option value="StarWars">r/StarWars</option>
+                        <option value="anime">r/anime</option>
+                        <option value="books">r/books</option>
+                        <option value="gifs">r/gifs</option>
+                        <option value="videos">r/videos</option>
+                        
+                        <!-- Gaming -->
+                        <option value="pcgaming">r/pcgaming</option>
+                        <option value="PS5">r/PS5</option>
+                        <option value="xbox">r/xbox</option>
+                        <option value="NintendoSwitch">r/NintendoSwitch</option>
+                        <option value="minecraft">r/minecraft</option>
+                        <option value="leagueoflegends">r/leagueoflegends</option>
+                        <option value="Overwatch">r/Overwatch</option>
+                        <option value="FortNiteBR">r/FortNiteBR</option>
+                        <option value="GameDeals">r/GameDeals</option>
+                        
+                        <!-- Lifestyle & Self Improvement -->
+                        <option value="LifeProTips">r/LifeProTips</option>
+                        <option value="GetMotivated">r/GetMotivated</option>
+                        <option value="productivity">r/productivity</option>
+                        <option value="fitness">r/fitness</option>
+                        <option value="loseit">r/loseit</option>
+                        <option value="Meditation">r/Meditation</option>
+                        <option value="PersonalFinance">r/PersonalFinance</option>
+                        <option value="investing">r/investing</option>
+                        <option value="financialindependence">r/financialindependence</option>
+                        
+                        <!-- Art & Creativity -->
+                        <option value="Art">r/Art</option>
+                        <option value="photography">r/photography</option>
+                        <option value="design">r/design</option>
+                        <option value="DIY">r/DIY</option>
+                        <option value="crafts">r/crafts</option>
+                        <option value="drawing">r/drawing</option>
+                        <option value="painting">r/painting</option>
+                        <option value="photoshopbattles">r/photoshopbattles</option>
+                        
+                        <!-- Food & Cooking -->
+                        <option value="food">r/food</option>
+                        <option value="Cooking">r/Cooking</option>
+                        <option value="recipes">r/recipes</option>
+                        <option value="MealPrepSunday">r/MealPrepSunday</option>
+                        <option value="FoodPorn">r/FoodPorn</option>
+                        <option value="streetfood">r/streetfood</option>
+                        <option value="Pizza">r/Pizza</option>
+                        <option value="Coffee">r/Coffee</option>
+                        
+                        <!-- Sports -->
+                        <option value="sports">r/sports</option>
+                        <option value="nfl">r/nfl</option>
+                        <option value="nba">r/nba</option>
+                        <option value="soccer">r/soccer</option>
+                        <option value="baseball">r/baseball</option>
+                        <option value="hockey">r/hockey</option>
+                        <option value="MMA">r/MMA</option>
+                        <option value="olympics">r/olympics</option>
+                        
+                        <!-- Humor & Memes -->
+                        <option value="memes">r/memes</option>
+                        <option value="dankmemes">r/dankmemes</option>
+                        <option value="wholesomememes">r/wholesomememes</option>
+                        <option value="facepalm">r/facepalm</option>
+                        <option value="oddlysatisfying">r/oddlysatisfying</option>
+                        <option value="unexpected">r/unexpected</option>
+                        <option value="therewasanattempt">r/therewasanattempt</option>
+                        <option value="nextfuckinglevel">r/nextfuckinglevel</option>
+                        
+                        <!-- Business & Career -->
+                        <option value="entrepreneur">r/entrepreneur</option>
+                        <option value="startups">r/startups</option>
+                        <option value="business">r/business</option>
+                        <option value="jobs">r/jobs</option>
+                        <option value="careeradvice">r/careeradvice</option>
+                        <option value="marketing">r/marketing</option>
+                        <option value="freelance">r/freelance</option>
+                        
+                        <!-- Travel & Places -->
+                        <option value="travel">r/travel</option>
+                        <option value="backpacking">r/backpacking</option>
+                        <option value="solotravel">r/solotravel</option>
+                        <option value="earthporn">r/earthporn</option>
+                        <option value="cityporn">r/cityporn</option>
+                        <option value="roadtrip">r/roadtrip</option>
+                        
+                        <!-- Education & Learning -->
+                        <option value="explainlikeimfive">r/explainlikeimfive</option>
+                        <option value="YouShouldKnow">r/YouShouldKnow</option>
+                        <option value="coolguides">r/coolguides</option>
+                        <option value="LearnUselessTalents">r/LearnUselessTalents</option>
+                        <option value="IWantToLearn">r/IWantToLearn</option>
+                        
+                        <!-- Animals & Nature -->
+                        <option value="AnimalsBeingBros">r/AnimalsBeingBros</option>
+                        <option value="NatureIsFuckingLit">r/NatureIsFuckingLit</option>
+                        <option value="cats">r/cats</option>
+                        <option value="dogs">r/dogs</option>
+                        <option value="puppies">r/puppies</option>
+                        <option value="rarepuppers">r/rarepuppers</option>
+                        <option value="wildlife">r/wildlife</option>
+                        
+                        <!-- Social & Discussion -->
+                        <option value="unpopularopinion">r/unpopularopinion</option>
+                        <option value="changemyview">r/changemyview</option>
+                        <option value="relationship_advice">r/relationship_advice</option>
+                        <option value="AmItheAsshole">r/AmItheAsshole</option>
+                        <option value="confession">r/confession</option>
+                        <option value="offmychest">r/offmychest</option>
+                        
+                        <!-- Crypto & Finance -->
+                        <option value="cryptocurrency">r/cryptocurrency</option>
+                        <option value="Bitcoin">r/Bitcoin</option>
+                        <option value="ethereum">r/ethereum</option>
+                        <option value="wallstreetbets">r/wallstreetbets</option>
+                        <option value="stocks">r/stocks</option>
+                        
+                        <!-- Reddit Communities -->
+                        <option value="bestof">r/bestof</option>
+                        <option value="OutOfTheLoop">r/OutOfTheLoop</option>
+                        <option value="NoStupidQuestions">r/NoStupidQuestions</option>
+                        <option value="tifu">r/tifu</option>
+                        <option value="petpeeves">r/petpeeves</option>
+                    </select>
+                    <select id="sortSelect" class="sort-select">
+                        <option value="hot">🔥 Hot</option>
+                        <option value="new">🆕 New</option>
+                        <option value="top">⭐ Top</option>
+                        <option value="rising">📈 Rising</option>
+                    </select>
+                    <button id="viewModeBtn" class="view-mode-btn" title="Toggle View Mode">
+                        <i class="fas fa-th"></i>
+                    </button>
+                    <button id="refreshBtn" class="refresh-btn">
+                        <i class="fas fa-sync-alt"></i>
+                        Refresh
+                    </button>
+                </div>
+            </div>
+            
+            <div class="advanced-controls">
+                <div class="filter-tags">
+                    <button class="filter-tag active" data-filter="all">All Posts</button>
+                    <button class="filter-tag" data-filter="images">Images</button>
+                    <button class="filter-tag" data-filter="videos">Videos</button>
+                    <button class="filter-tag" data-filter="text">Text Posts</button>
+                    <button class="filter-tag" data-filter="links">Links</button>
+                </div>
+                <div class="view-options">
+                    <span class="posts-count">Loading posts...</span>
+                    <button id="darkModeToggle" class="dark-mode-toggle" title="Toggle Dark Mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main class="main">
+            <div id="loadingSpinner" class="loading-spinner">
+                <div class="spinner"></div>
+                <p>Loading trending posts...</p>
+            </div>
+
+            <div id="errorMessage" class="error-message" style="display: none;">
+                <i class="fas fa-exclamation-triangle"></i>
+                <p>Failed to load posts. Please try again.</p>
+                <button id="retryBtn" class="retry-btn">Retry</button>
+            </div>
+
+            <div id="postsContainer" class="posts-container">
+                <!-- Posts will be dynamically inserted here -->
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Reddit Trending Viewer | Data from Reddit API</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
